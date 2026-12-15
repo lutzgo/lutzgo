@@ -28,4 +28,4 @@ Teacher, tinkerer and former science journalist from Düsseldorf. I work where t
 | [ChemieVersuche](https://lutzgo.github.io/ChemieVersuche/) | Hands-on chemistry experiments for school as a website (German) |
 
 #### 📫 Reach me
-gmail: `lutz0go` · Düsseldorf, Germany
+[LinkedIn](https://www.linkedin.com/in/lutzgo) · gmail: `lutz0go` · Düsseldorf, Germany
